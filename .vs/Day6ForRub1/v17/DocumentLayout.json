@@ -1,0 +1,458 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\Desktop\\DAY_06\\DAY_06\\Day6ForRub1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{650ACAA0-DCF5-4AEE-BC78-3A46D2016A48}|Day6ForRub1.csproj|c:\\users\\user\\desktop\\day_06\\day_06\\day6forrub1\\pages\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{650ACAA0-DCF5-4AEE-BC78-3A46D2016A48}|Day6ForRub1.csproj|solutionrelative:pages\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{650ACAA0-DCF5-4AEE-BC78-3A46D2016A48}|Day6ForRub1.csproj|c:\\users\\user\\desktop\\day_06\\day_06\\day6forrub1\\pages\\loginpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{650ACAA0-DCF5-4AEE-BC78-3A46D2016A48}|Day6ForRub1.csproj|solutionrelative:pages\\loginpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{650ACAA0-DCF5-4AEE-BC78-3A46D2016A48}|Day6ForRub1.csproj|c:\\users\\user\\desktop\\day_06\\day_06\\day6forrub1\\pages\\loginpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{650ACAA0-DCF5-4AEE-BC78-3A46D2016A48}|Day6ForRub1.csproj|solutionrelative:pages\\loginpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{650ACAA0-DCF5-4AEE-BC78-3A46D2016A48}|Day6ForRub1.csproj|c:\\users\\user\\desktop\\day_06\\day_06\\day6forrub1\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{650ACAA0-DCF5-4AEE-BC78-3A46D2016A48}|Day6ForRub1.csproj|solutionrelative:models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{650ACAA0-DCF5-4AEE-BC78-3A46D2016A48}|Day6ForRub1.csproj|c:\\users\\user\\desktop\\day_06\\day_06\\day6forrub1\\pages\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{650ACAA0-DCF5-4AEE-BC78-3A46D2016A48}|Day6ForRub1.csproj|solutionrelative:pages\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{650ACAA0-DCF5-4AEE-BC78-3A46D2016A48}|Day6ForRub1.csproj|c:\\users\\user\\desktop\\day_06\\day_06\\day6forrub1\\converters\\roletovisibilityconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{650ACAA0-DCF5-4AEE-BC78-3A46D2016A48}|Day6ForRub1.csproj|solutionrelative:converters\\roletovisibilityconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{650ACAA0-DCF5-4AEE-BC78-3A46D2016A48}|Day6ForRub1.csproj|c:\\users\\user\\desktop\\day_06\\day_06\\day6forrub1\\models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{650ACAA0-DCF5-4AEE-BC78-3A46D2016A48}|Day6ForRub1.csproj|solutionrelative:models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{650ACAA0-DCF5-4AEE-BC78-3A46D2016A48}|Day6ForRub1.csproj|c:\\users\\user\\desktop\\day_06\\day_06\\day6forrub1\\converters\\imagepathtoimageconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{650ACAA0-DCF5-4AEE-BC78-3A46D2016A48}|Day6ForRub1.csproj|solutionrelative:converters\\imagepathtoimageconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{650ACAA0-DCF5-4AEE-BC78-3A46D2016A48}|Day6ForRub1.csproj|c:\\users\\user\\desktop\\day_06\\day_06\\day6forrub1\\models\\tovar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{650ACAA0-DCF5-4AEE-BC78-3A46D2016A48}|Day6ForRub1.csproj|solutionrelative:models\\tovar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{650ACAA0-DCF5-4AEE-BC78-3A46D2016A48}|Day6ForRub1.csproj|c:\\users\\user\\desktop\\day_06\\day_06\\day6forrub1\\models\\edizm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{650ACAA0-DCF5-4AEE-BC78-3A46D2016A48}|Day6ForRub1.csproj|solutionrelative:models\\edizm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{650ACAA0-DCF5-4AEE-BC78-3A46D2016A48}|Day6ForRub1.csproj|c:\\users\\user\\desktop\\day_06\\day_06\\day6forrub1\\models\\postavshik.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{650ACAA0-DCF5-4AEE-BC78-3A46D2016A48}|Day6ForRub1.csproj|solutionrelative:models\\postavshik.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{650ACAA0-DCF5-4AEE-BC78-3A46D2016A48}|Day6ForRub1.csproj|c:\\users\\user\\desktop\\day_06\\day_06\\day6forrub1\\models\\proizvoditel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{650ACAA0-DCF5-4AEE-BC78-3A46D2016A48}|Day6ForRub1.csproj|solutionrelative:models\\proizvoditel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{650ACAA0-DCF5-4AEE-BC78-3A46D2016A48}|Day6ForRub1.csproj|c:\\users\\user\\desktop\\day_06\\day_06\\day6forrub1\\models\\categoty.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{650ACAA0-DCF5-4AEE-BC78-3A46D2016A48}|Day6ForRub1.csproj|solutionrelative:models\\categoty.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{650ACAA0-DCF5-4AEE-BC78-3A46D2016A48}|Day6ForRub1.csproj|c:\\users\\user\\desktop\\day_06\\day_06\\day6forrub1\\basedbservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{650ACAA0-DCF5-4AEE-BC78-3A46D2016A48}|Day6ForRub1.csproj|solutionrelative:basedbservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{650ACAA0-DCF5-4AEE-BC78-3A46D2016A48}|Day6ForRub1.csproj|c:\\users\\user\\desktop\\day_06\\day_06\\day6forrub1\\models\\day6rubforcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{650ACAA0-DCF5-4AEE-BC78-3A46D2016A48}|Day6ForRub1.csproj|solutionrelative:models\\day6rubforcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{650ACAA0-DCF5-4AEE-BC78-3A46D2016A48}|Day6ForRub1.csproj|c:\\users\\user\\desktop\\day_06\\day_06\\day6forrub1\\pages\\zakazipage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{650ACAA0-DCF5-4AEE-BC78-3A46D2016A48}|Day6ForRub1.csproj|solutionrelative:pages\\zakazipage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{650ACAA0-DCF5-4AEE-BC78-3A46D2016A48}|Day6ForRub1.csproj|c:\\users\\user\\desktop\\day_06\\day_06\\day6forrub1\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{650ACAA0-DCF5-4AEE-BC78-3A46D2016A48}|Day6ForRub1.csproj|solutionrelative:app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{650ACAA0-DCF5-4AEE-BC78-3A46D2016A48}|Day6ForRub1.csproj|c:\\users\\user\\desktop\\day_06\\day_06\\day6forrub1\\day6forrub1.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{650ACAA0-DCF5-4AEE-BC78-3A46D2016A48}|Day6ForRub1.csproj|solutionrelative:day6forrub1.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{650ACAA0-DCF5-4AEE-BC78-3A46D2016A48}|Day6ForRub1.csproj|c:\\users\\user\\desktop\\day_06\\day_06\\day6forrub1\\pages\\addpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{650ACAA0-DCF5-4AEE-BC78-3A46D2016A48}|Day6ForRub1.csproj|solutionrelative:pages\\addpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{650ACAA0-DCF5-4AEE-BC78-3A46D2016A48}|Day6ForRub1.csproj|c:\\users\\user\\desktop\\day_06\\day_06\\day6forrub1\\pages\\editpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{650ACAA0-DCF5-4AEE-BC78-3A46D2016A48}|Day6ForRub1.csproj|solutionrelative:pages\\editpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{650ACAA0-DCF5-4AEE-BC78-3A46D2016A48}|Day6ForRub1.csproj|c:\\users\\user\\desktop\\day_06\\day_06\\day6forrub1\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{650ACAA0-DCF5-4AEE-BC78-3A46D2016A48}|Day6ForRub1.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{650ACAA0-DCF5-4AEE-BC78-3A46D2016A48}|Day6ForRub1.csproj|c:\\users\\user\\desktop\\day_06\\day_06\\day6forrub1\\pages\\addpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{650ACAA0-DCF5-4AEE-BC78-3A46D2016A48}|Day6ForRub1.csproj|solutionrelative:pages\\addpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{650ACAA0-DCF5-4AEE-BC78-3A46D2016A48}|Day6ForRub1.csproj|c:\\users\\user\\desktop\\day_06\\day_06\\day6forrub1\\pages\\editpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{650ACAA0-DCF5-4AEE-BC78-3A46D2016A48}|Day6ForRub1.csproj|solutionrelative:pages\\editpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{650ACAA0-DCF5-4AEE-BC78-3A46D2016A48}|Day6ForRub1.csproj|c:\\users\\user\\desktop\\day_06\\day_06\\day6forrub1\\pages\\zakazipage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{650ACAA0-DCF5-4AEE-BC78-3A46D2016A48}|Day6ForRub1.csproj|solutionrelative:pages\\zakazipage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{650ACAA0-DCF5-4AEE-BC78-3A46D2016A48}|Day6ForRub1.csproj|c:\\users\\user\\desktop\\day_06\\day_06\\day6forrub1\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{650ACAA0-DCF5-4AEE-BC78-3A46D2016A48}|Day6ForRub1.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:1:0:{650ACAA0-DCF5-4AEE-BC78-3A46D2016A48}|Day6ForRub1.csproj|c:\\users\\user\\desktop\\day_06\\day_06\\day6forrub1\\day6forrub1.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:1:0:{650ACAA0-DCF5-4AEE-BC78-3A46D2016A48}|Day6ForRub1.csproj|solutionrelative:day6forrub1.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:2:0:{650ACAA0-DCF5-4AEE-BC78-3A46D2016A48}|Day6ForRub1.csproj|c:\\users\\user\\desktop\\day_06\\day_06\\day6forrub1\\day6forrub1.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:2:0:{650ACAA0-DCF5-4AEE-BC78-3A46D2016A48}|Day6ForRub1.csproj|solutionrelative:day6forrub1.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Day6ForRub1.csproj",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\DAY_06\\DAY_06\\Day6ForRub1\\Day6ForRub1.csproj",
+              "RelativeDocumentMoniker": "Day6ForRub1.csproj",
+              "ToolTip": "C:\\Users\\User\\Desktop\\DAY_06\\DAY_06\\Day6ForRub1\\Day6ForRub1.csproj",
+              "RelativeToolTip": "Day6ForRub1.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAASAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-05T03:39:08.547Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\DAY_06\\DAY_06\\Day6ForRub1\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Models\\User.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\DAY_06\\DAY_06\\Day6ForRub1\\Models\\User.cs",
+              "RelativeToolTip": "Models\\User.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T07:26:11.333Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Role.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\DAY_06\\DAY_06\\Day6ForRub1\\Models\\Role.cs",
+              "RelativeDocumentMoniker": "Models\\Role.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\DAY_06\\DAY_06\\Day6ForRub1\\Models\\Role.cs",
+              "RelativeToolTip": "Models\\Role.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T07:26:00.757Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\DAY_06\\DAY_06\\Day6ForRub1\\Pages\\MainPage.xaml",
+              "RelativeDocumentMoniker": "Pages\\MainPage.xaml",
+              "ToolTip": "C:\\Users\\User\\Desktop\\DAY_06\\DAY_06\\Day6ForRub1\\Pages\\MainPage.xaml",
+              "RelativeToolTip": "Pages\\MainPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-05T03:44:34.218Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\DAY_06\\DAY_06\\Day6ForRub1\\Pages\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "Pages\\MainPage.xaml.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\DAY_06\\DAY_06\\Day6ForRub1\\Pages\\MainPage.xaml.cs",
+              "RelativeToolTip": "Pages\\MainPage.xaml.cs",
+              "ViewState": "AQIAABoAAAAAAAAAAAAAADUAAAA1AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T04:37:13.176Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Proizvoditel.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\DAY_06\\DAY_06\\Day6ForRub1\\Models\\Proizvoditel.cs",
+              "RelativeDocumentMoniker": "Models\\Proizvoditel.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\DAY_06\\DAY_06\\Day6ForRub1\\Models\\Proizvoditel.cs",
+              "RelativeToolTip": "Models\\Proizvoditel.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAWAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T07:05:05.778Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Postavshik.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\DAY_06\\DAY_06\\Day6ForRub1\\Models\\Postavshik.cs",
+              "RelativeDocumentMoniker": "Models\\Postavshik.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\DAY_06\\DAY_06\\Day6ForRub1\\Models\\Postavshik.cs",
+              "RelativeToolTip": "Models\\Postavshik.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAWAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T07:05:55.93Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "EdIzm.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\DAY_06\\DAY_06\\Day6ForRub1\\Models\\EdIzm.cs",
+              "RelativeDocumentMoniker": "Models\\EdIzm.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\DAY_06\\DAY_06\\Day6ForRub1\\Models\\EdIzm.cs",
+              "RelativeToolTip": "Models\\EdIzm.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAYAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T07:06:59.777Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "BaseDbServices.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\DAY_06\\DAY_06\\Day6ForRub1\\BaseDbServices.cs",
+              "RelativeDocumentMoniker": "BaseDbServices.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\DAY_06\\DAY_06\\Day6ForRub1\\BaseDbServices.cs",
+              "RelativeToolTip": "BaseDbServices.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAArAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T03:41:01.506Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RoleToVisibilityConverter.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\DAY_06\\DAY_06\\Day6ForRub1\\Converters\\RoleToVisibilityConverter.cs",
+              "RelativeDocumentMoniker": "Converters\\RoleToVisibilityConverter.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\DAY_06\\DAY_06\\Day6ForRub1\\Converters\\RoleToVisibilityConverter.cs",
+              "RelativeToolTip": "Converters\\RoleToVisibilityConverter.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABgAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T06:25:56.049Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LoginPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\DAY_06\\DAY_06\\Day6ForRub1\\Pages\\LoginPage.xaml.cs",
+              "RelativeDocumentMoniker": "Pages\\LoginPage.xaml.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\DAY_06\\DAY_06\\Day6ForRub1\\Pages\\LoginPage.xaml.cs",
+              "RelativeToolTip": "Pages\\LoginPage.xaml.cs",
+              "ViewState": "AQIAAAgAAAAAAAAAAAAwwCEAAAA3AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T04:37:58.859Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LoginPage.xaml",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\DAY_06\\DAY_06\\Day6ForRub1\\Pages\\LoginPage.xaml",
+              "RelativeDocumentMoniker": "Pages\\LoginPage.xaml",
+              "ToolTip": "C:\\Users\\User\\Desktop\\DAY_06\\DAY_06\\Day6ForRub1\\Pages\\LoginPage.xaml",
+              "RelativeToolTip": "Pages\\LoginPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-05T03:59:26.104Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ImagePathToImageConverter.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\DAY_06\\DAY_06\\Day6ForRub1\\Converters\\ImagePathToImageConverter.cs",
+              "RelativeDocumentMoniker": "Converters\\ImagePathToImageConverter.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\DAY_06\\DAY_06\\Day6ForRub1\\Converters\\ImagePathToImageConverter.cs",
+              "RelativeToolTip": "Converters\\ImagePathToImageConverter.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABMAAAAwAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T06:39:14.661Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\DAY_06\\DAY_06\\Day6ForRub1\\App.xaml",
+              "RelativeDocumentMoniker": "App.xaml",
+              "ToolTip": "C:\\Users\\User\\Desktop\\DAY_06\\DAY_06\\Day6ForRub1\\App.xaml",
+              "RelativeToolTip": "App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-05T03:45:07.067Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ZakaziPage.xaml",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\DAY_06\\DAY_06\\Day6ForRub1\\Pages\\ZakaziPage.xaml",
+              "RelativeDocumentMoniker": "Pages\\ZakaziPage.xaml",
+              "ToolTip": "C:\\Users\\User\\Desktop\\DAY_06\\DAY_06\\Day6ForRub1\\Pages\\ZakaziPage.xaml",
+              "RelativeToolTip": "Pages\\ZakaziPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-05T03:59:49.886Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Tovar.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\DAY_06\\DAY_06\\Day6ForRub1\\Models\\Tovar.cs",
+              "RelativeDocumentMoniker": "Models\\Tovar.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\DAY_06\\DAY_06\\Day6ForRub1\\Models\\Tovar.cs",
+              "RelativeToolTip": "Models\\Tovar.cs",
+              "ViewState": "AQIAAAcAAAAAAAAAAIBCwBsAAAAYAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T06:59:57.116Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Day6RubForContext.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\DAY_06\\DAY_06\\Day6ForRub1\\Models\\Day6RubForContext.cs",
+              "RelativeDocumentMoniker": "Models\\Day6RubForContext.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\DAY_06\\DAY_06\\Day6ForRub1\\Models\\Day6RubForContext.cs",
+              "RelativeToolTip": "Models\\Day6RubForContext.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAcAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T06:55:16.562Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Categoty.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\DAY_06\\DAY_06\\Day6ForRub1\\Models\\Categoty.cs",
+              "RelativeDocumentMoniker": "Models\\Categoty.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\DAY_06\\DAY_06\\Day6ForRub1\\Models\\Categoty.cs",
+              "RelativeToolTip": "Models\\Categoty.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T07:02:25.154Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Day6ForRub1.csproj",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\DAY_06\\DAY_06\\Day6ForRub1\\Day6ForRub1.csproj",
+              "RelativeDocumentMoniker": "Day6ForRub1.csproj",
+              "ToolTip": "C:\\Users\\User\\Desktop\\DAY_06\\DAY_06\\Day6ForRub1\\Day6ForRub1.csproj",
+              "RelativeToolTip": "Day6ForRub1.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAASAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-05T03:39:08.547Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Day6ForRub1",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\DAY_06\\DAY_06\\Day6ForRub1\\Day6ForRub1.csproj",
+              "RelativeDocumentMoniker": "Day6ForRub1.csproj",
+              "ToolTip": "C:\\Users\\User\\Desktop\\DAY_06\\DAY_06\\Day6ForRub1\\Day6ForRub1.csproj",
+              "RelativeToolTip": "Day6ForRub1.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-05T06:35:32.984Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AddPage.xaml",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\DAY_06\\DAY_06\\Day6ForRub1\\Pages\\AddPage.xaml",
+              "RelativeDocumentMoniker": "Pages\\AddPage.xaml",
+              "ToolTip": "C:\\Users\\User\\Desktop\\DAY_06\\DAY_06\\Day6ForRub1\\Pages\\AddPage.xaml",
+              "RelativeToolTip": "Pages\\AddPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-05T04:00:32.638Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "EditPage.xaml",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\DAY_06\\DAY_06\\Day6ForRub1\\Pages\\EditPage.xaml",
+              "RelativeDocumentMoniker": "Pages\\EditPage.xaml",
+              "ToolTip": "C:\\Users\\User\\Desktop\\DAY_06\\DAY_06\\Day6ForRub1\\Pages\\EditPage.xaml",
+              "RelativeToolTip": "Pages\\EditPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-05T04:00:49.493Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\DAY_06\\DAY_06\\Day6ForRub1\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "MainWindow.xaml",
+              "ToolTip": "C:\\Users\\User\\Desktop\\DAY_06\\DAY_06\\Day6ForRub1\\MainWindow.xaml",
+              "RelativeToolTip": "MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-05T03:37:39.307Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "AddPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\DAY_06\\DAY_06\\Day6ForRub1\\Pages\\AddPage.xaml.cs",
+              "RelativeDocumentMoniker": "Pages\\AddPage.xaml.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\DAY_06\\DAY_06\\Day6ForRub1\\Pages\\AddPage.xaml.cs",
+              "RelativeToolTip": "Pages\\AddPage.xaml.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T05:51:29.163Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "EditPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\DAY_06\\DAY_06\\Day6ForRub1\\Pages\\EditPage.xaml.cs",
+              "RelativeDocumentMoniker": "Pages\\EditPage.xaml.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\DAY_06\\DAY_06\\Day6ForRub1\\Pages\\EditPage.xaml.cs",
+              "RelativeToolTip": "Pages\\EditPage.xaml.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T04:02:49.296Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ZakaziPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\DAY_06\\DAY_06\\Day6ForRub1\\Pages\\ZakaziPage.xaml.cs",
+              "RelativeDocumentMoniker": "Pages\\ZakaziPage.xaml.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\DAY_06\\DAY_06\\Day6ForRub1\\Pages\\ZakaziPage.xaml.cs",
+              "RelativeToolTip": "Pages\\ZakaziPage.xaml.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T05:33:59.984Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\DAY_06\\DAY_06\\Day6ForRub1\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\DAY_06\\DAY_06\\Day6ForRub1\\MainWindow.xaml.cs",
+              "RelativeToolTip": "MainWindow.xaml.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T03:37:36.403Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
